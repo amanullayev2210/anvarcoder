@@ -1135,14 +1135,6 @@ ul {
     color: var(--accent-hover);
 }
 
-.link-arrow {
-    display: inline-block;
-    transition: transform 0.3s ease;
-}
-
-.project-links a:hover .link-arrow {
-    transform: rotate(42deg);
-}
 
 /* Dark theme */
 [data-theme="dark"] .project-card {
@@ -2060,6 +2052,7 @@ ul {
     min-height: 52px;
     padding: 14px 24px;
     margin-top: 10px;
+    gap: 8px;
 
     background-color: #2563eb;
     color: #ffffff;
@@ -2196,17 +2189,6 @@ ul {
 }
 
 .contact-submit:hover .link-arrow {
-    transform: rotate(42deg);
-}
-
-/* footer button arrow animation */
-
-.footer-socials a .link-arrow {
-    display: inline-block;
-    transition: transform 0.3s ease;
-}
-
-.footer-socials a:hover .link-arrow {
     transform: rotate(42deg);
 }
 
